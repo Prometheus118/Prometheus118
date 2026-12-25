@@ -2,6 +2,8 @@
 
 <img alt="Christian Atienza" src="dark.svg" width="100%">
 
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="120">
+
 </div>
 
 <h3 align="center">Full Stack Developer 👋</h3>
@@ -107,12 +109,6 @@ with Java and Spring and frontend development with Angular.
 <br>
 
 ## 👾 Recent Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prometheus118/Prometheus118/output/commit-invaders-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Prometheus118/Prometheus118/output/commit-invaders.svg">
-  <img alt="commit invaders" width="860" height="230" src="https://raw.githubusercontent.com/Prometheus118/Prometheus118/output/commit-invaders.svg">
-</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prometheus118/Prometheus118/output/pacman-contribution-graph-dark.svg">
